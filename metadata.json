@@ -1,0 +1,6 @@
+{
+  "name": "अध्ययन",
+  "description": "हिंदी NCERT अध्ययन ऐप — कक्षा 6 से 12 की किताबें, अध्याय-वार वीडियो पाठ, नोट्स, पोस्टर, इंटरैक्टिव माइंड मैप, पॉडकास्ट, फ्लैशकार्ड, क्विज़, प्रैक्टिस वर्ल्ड और यूट्यूब वर्ल्ड।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
